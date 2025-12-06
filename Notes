@@ -1,0 +1,40 @@
+Linear Search:   Best time complexity of linear serach is O(1) and worst case is O(N) where N is the size of array
+
+2: Binary Search:  Time complexity O(logn). Binary element is work only on sorted array
+
+Cyclic sort: When given numbers from 1 to N use Cyclic sort
+
+
+                  Time & Space complexity
+                
+Big oh notation (Upper bound / Worst case) is opposite of big omega notation (Lower bound / Best case)
+Theta notaion is combine of big oh notation & big omega notation (combination of worst case & best case)
+Auxiliary Space: Auxiliary Space is the extra space or temporary space used by an algorithm.
+Space combine: Space complexity of an algorithm is total space taken by the algorithm with respect to the input size. space complexity includes both Auxiliary space and space used by the input.
+
+                 Akra Baji formula
+                 Master's Theorem
+                 Plug & Jug
+
+Bubble Sort: Worst case & Average case - O(n*n)
+             Best case - O(n)
+             Auxiliary Space - O(1)
+             stable - yes
+             
+Selection Sort: Worst case - n^2
+                Average case - n^2
+                Best case - n^2
+                space complexity - 1
+                stable - notaion
+                The good thing is it never makes mre than O(n) swaps and can be useful when memory write is a costly operation
+
+Insertion sort: Time complexity - O(n*2)
+                Auxiliary Space - O(1)
+
+Merge sort: Time complexity - O(n log n)
+
+Recursive Algorithm: Space complexity - height of the tree O(n)
+
+                      OOPS
+Oops is a user defineddata type
+classes are passed by reference

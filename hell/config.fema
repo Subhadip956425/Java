@@ -1,0 +1,24 @@
+{
+  "units": {
+    "length": "m",
+    "force": "kN",
+    "stress": "MPa",
+    "temperature": "C"
+  },
+  "display": {
+    "theme": "system",
+    "fontSize": 14,
+    "gridSize": 1,
+    "snapTolerance": 0.1
+  },
+  "analysis": {
+    "defaultSolver": "sparse",
+    "convergenceTolerance": 0.000001,
+    "maxIterations": 100
+  },
+  "performance": {
+    "enableHardwareAcceleration": true,
+    "maxCores": 4,
+    "memoryLimit": 4096
+  }
+}
